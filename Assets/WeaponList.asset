@@ -16,40 +16,40 @@ MonoBehaviour:
   - name: Arco&Flecha
     sprite: {fileID: 21300000, guid: bf8a92b36ada5384e83d8207840decbe, type: 3}
     iconScale: 0
-    iconOffset: {x: 0, y: 0}
-    iconRotation: 0
+    iconOffset: {x: 6.55, y: 3.84}
+    iconRotation: -93.09
     prefab3D: {fileID: 919132149155446097, guid: 6155aec471e257548925bc4936729f25, type: 3}
     viewRotationOffset: {x: 0, y: 0, z: 0}
     viewScale: 0
   - name: Pistola
     sprite: {fileID: 21300000, guid: 17739f7ead19d374b8cc11766fe27db2, type: 3}
     iconScale: 0
-    iconOffset: {x: 0, y: 0}
-    iconRotation: 0
+    iconOffset: {x: -7.67, y: -2.09}
+    iconRotation: -18.89
     prefab3D: {fileID: 919132149155446097, guid: 9316f9a003aa7d54e9d541eead742d2a, type: 3}
     viewRotationOffset: {x: 2.69, y: 1.44, z: 1.97}
     viewScale: 0
   - name: Punhal
     sprite: {fileID: 21300000, guid: f2b828d33f7c9034a97d5894f3967f37, type: 3}
     iconScale: 0
-    iconOffset: {x: 0, y: 0}
-    iconRotation: 0
+    iconOffset: {x: 0, y: 3.57}
+    iconRotation: 16.21
     prefab3D: {fileID: 919132149155446097, guid: 0974b1aa8245902419ff549201881fd5, type: 3}
     viewRotationOffset: {x: 0, y: 0, z: 0}
     viewScale: 0
   - name: Foice
     sprite: {fileID: 21300000, guid: d8a142cceaed37b4bbb3384ac26ce4ea, type: 3}
     iconScale: 0.8
-    iconOffset: {x: 0, y: 0}
-    iconRotation: -112.41
+    iconOffset: {x: -9.21, y: 22.5}
+    iconRotation: 8.7
     prefab3D: {fileID: 919132149155446097, guid: f5705afc1dd799b4b901cd8328d1efc3, type: 3}
     viewRotationOffset: {x: 0, y: 0, z: 0}
     viewScale: 1.05
   - name: Adaga
     sprite: {fileID: 21300000, guid: a7fd84ad97c76814981f4f27d19b45bc, type: 3}
     iconScale: 0
-    iconOffset: {x: 0, y: 0}
-    iconRotation: 0
+    iconOffset: {x: 12, y: -0.92}
+    iconRotation: 30.7
     prefab3D: {fileID: 919132149155446097, guid: 2143884abac92244996aa90582f54503, type: 3}
     viewRotationOffset: {x: 0, y: 0, z: 0}
     viewScale: 0
