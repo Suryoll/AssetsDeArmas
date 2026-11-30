@@ -46,6 +46,19 @@ public class SelectionWheel : MonoBehaviour
 
     }
 
+    private void ApplyWeaponNameStyle(WEAPON_INFO info)
+    {
+        if (weaponName == null) return;
+
+        weaponName.text = info.name;
+        weaponName.color = info.nameColor.a > 0f ? info.nameColor : Color.white;
+
+        RectTransform nameRect = weaponName.rectTransform;
+        nameRect.anchoredPosition = info.nameOffset;
+        nameRect.localScale = Vector3.one * (info.nameScale > 0f ? info.nameScale : 1f);
+        nameRect.localRotation = Quaternion.Euler(0f, 0f, info.nameRotation);
+    }
+
     void Start()
     {
 
@@ -69,10 +82,12 @@ public class SelectionWheel : MonoBehaviour
 
         RefreshIcons();
         LayoutSlots();
+        ApplyWeaponNameStyle(SelectedWeapon);
 
         weaponName.text = SelectedWeapon.name;
 
         gameObject.SetActive(tuningMode);
+        
 
     }
 
@@ -119,6 +134,7 @@ public class SelectionWheel : MonoBehaviour
     {
         gameObject.SetActive(true);
         weaponName.text = SelectedWeapon.name;
+        ApplyWeaponNameStyle(SelectedWeapon);
     }
 
     public void Close()
@@ -148,13 +164,14 @@ public class SelectionWheel : MonoBehaviour
             Image slotImage = slots[i].GetComponent<Image>();
             if (angle <= angleInterval / 2)
             {
-                slotImage.color = Color.Lerp(slotImage.color, Color.white, 0.01f);
+                ApplyWeaponNameStyle(weaponData.weapons[i]);
+                slotImage.color = Color.Lerp(slotImage.color, Color.white, 0.10f);
                 weaponName.text = weaponData.weapons[i].name;
                 selectedIndex = i;
             }
             else
             {
-                slotImage.color = Color.Lerp(slotImage.color, Color.white * 0.5f, 0.01f);
+                slotImage.color = Color.Lerp(slotImage.color, Color.white * 0.8f, 0.05f);
             }
 
         }
@@ -171,6 +188,7 @@ public class SelectionWheel : MonoBehaviour
         {
             RefreshIcons();
             LayoutSlots();
+            ApplyWeaponNameStyle(SelectedWeapon);
         }
 
         Selection();

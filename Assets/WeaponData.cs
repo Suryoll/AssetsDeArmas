@@ -29,13 +29,23 @@ public struct WEAPON_INFO
 
     [Tooltip("Multiplicador de tamanho no visualizador. 0 = usa 1.")]
     public float viewScale;
-}
 
+    [Header("UI - Nome da Arma")]
+    [Tooltip("Deslocamento do texto do nome na tela para esta arma.")]
+    public Vector2 nameOffset;
+
+    [Tooltip("Multiplicador de escala do nome. 0 = usa 1.")]
+    public float nameScale;
+
+    [Tooltip("Rotação do texto do nome, em graus.")]
+    public float nameRotation;
+
+    [Tooltip("Cor do texto do nome. Alfa 0 = usa branco.")]
+    public Color nameColor;
+}
 
 [CreateAssetMenu(fileName = "Data", menuName = "ScriptableObjects/WeaponData", order = 1)]
 public class WeaponData : ScriptableObject
 {
-
-    public List<WEAPON_INFO> weapons;
-
+    public List<WEAPON_INFO> weapons = new List<WEAPON_INFO>();
 }
